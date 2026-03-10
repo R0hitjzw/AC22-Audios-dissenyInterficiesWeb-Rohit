@@ -1,0 +1,232 @@
+<!DOCTYPE html>
+<html lang="ca">
+
+<head>
+    <meta charset="UTF-8">
+    <title>Comparativa de formats d’àudio HTML5</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+
+<body>
+
+    <header>
+        <h1>Arxius d’àudio HTML5</h1>
+    </header>
+
+    <main class="container">
+
+        <section class="audio-grid">
+            <div class="firstRow">
+                <div class="audio-card">
+                    <h3>MP3 – Estéreo</h3>
+                    <audio src="./audio/mp3Estereo.mp3" controls></audio>
+
+                    <div class="playPause">
+                        <button onclick="playAudio(this)">Play</button>
+                        <button onclick="pauseAudio(this)">Pause</button>
+                    </div>
+
+                    <div class="volume">
+                        <button onclick="volumeUp(this)">Volum +</button>
+                        <button onclick="volumeDown(this)">Volum -</button>
+                    </div>
+
+                    <div class="speed">
+                        <button onclick="speedUp(this)">Velocitat +</button>
+                        <button onclick="speedDown(this)">Velocitat -</button>
+                    </div>
+
+                    <div class="mute">
+                        <button onclick="muteToggle(this)">Mute / Unmute</button>
+                    </div>
+                </div>
+
+                <div class="audio-card">
+                    <h3>MP3 – Mono</h3>
+                    <audio src="./audio/mp3Mono.mp3" controls></audio>
+
+                    <div class="playPause">
+                        <button onclick="playAudio(this)">Play</button>
+                        <button onclick="pauseAudio(this)">Pause</button>
+                    </div>
+
+                    <div class="volume">
+                        <button onclick="volumeUp(this)">Volum +</button>
+                        <button onclick="volumeDown(this)">Volum -</button>
+                    </div>
+                    <div class="speed">
+                        <button onclick="speedUp(this)">Velocitat +</button>
+                        <button onclick="speedDown(this)">Velocitat -</button>
+                    </div>
+
+                    <div class="mute">
+                        <button onclick="muteToggle(this)">Mute / Unmute</button>
+                    </div>
+                </div>
+
+                <div class="audio-card">
+                    <h3>WAV</h3>
+                    <audio src="./audio/wavSample.wav" controls></audio>
+
+                    <div class="playPause">
+                        <button onclick="playAudio(this)">Play</button>
+                        <button onclick="pauseAudio(this)">Pause</button>
+                    </div>
+
+                    <div class="volume">
+                        <button onclick="volumeUp(this)">Volum +</button>
+                        <button onclick="volumeDown(this)">Volum -</button>
+                    </div>
+
+                    <div class="speed">
+                        <button onclick="speedUp(this)">Velocitat +</button>
+                        <button onclick="speedDown(this)">Velocitat -</button>
+                    </div>
+
+                    <div class="mute">
+                        <button onclick="muteToggle(this)">Mute / Unmute</button>
+                    </div>
+                </div>
+            </div>
+
+            <div class="secondRow">
+                <div class="audio-card">
+                    <h3>OGG</h3>
+                    <audio src="./audio/ogg.ogg" controls></audio>
+
+                    <div class="playPause">
+                        <button onclick="playAudio(this)">Play</button>
+                        <button onclick="pauseAudio(this)">Pause</button>
+                    </div>
+
+                    <div class="volume">
+                        <button onclick="volumeUp(this)">Volum +</button>
+                        <button onclick="volumeDown(this)">Volum -</button>
+                    </div>
+
+                    <div class="speed">
+                        <button onclick="speedUp(this)">Velocitat +</button>
+                        <button onclick="speedDown(this)">Velocitat -</button>
+                    </div>
+
+                    <div class="mute">
+                        <button onclick="muteToggle(this)">Mute / Unmute</button>
+                    </div>
+                </div>
+
+                <div class="audio-card">
+                    <h3>FLAC (16 bits)</h3>
+                    <audio src="./audio/flac16bits.flac" controls></audio>
+
+                    <div class="playPause">
+                        <button onclick="playAudio(this)">Play</button>
+                        <button onclick="pauseAudio(this)">Pause</button>
+                    </div>
+
+                    <div class="volume">
+                        <button onclick="volumeUp(this)">Volum +</button>
+                        <button onclick="volumeDown(this)">Volum -</button>
+                    </div>
+
+                    <div class="speed">
+                        <button onclick="speedUp(this)">Velocitat +</button>
+                        <button onclick="speedDown(this)">Velocitat -</button>
+                    </div>
+
+                    <div class="mute">
+                        <button onclick="muteToggle(this)">Mute / Unmute</button>
+                    </div>
+                </div>
+
+                <div class="audio-card">
+                    <h3>FLAC (24 bits)</h3>
+                    <audio src="./audio/flac24bits.flac" controls></audio>
+
+                    <div class="playPause">
+                        <button onclick="playAudio(this)">Play</button>
+                        <button onclick="pauseAudio(this)">Pause</button>
+                    </div>
+
+                    <div class="volume">
+                        <button onclick="volumeUp(this)">Volum +</button>
+                        <button onclick="volumeDown(this)">Volum -</button>
+                    </div>
+
+                    <div class="speed">
+                        <button onclick="speedUp(this)">Velocitat +</button>
+                        <button onclick="speedDown(this)">Velocitat -</button>
+                    </div>
+
+                    <div class="mute">
+                        <button onclick="muteToggle(this)">Mute / Unmute</button>
+                    </div>
+                </div>
+            </div>
+
+        </section>
+
+        <section class="table-section">
+            <h2>Taula comparativa</h2>
+            <table>
+                <thead>
+                    <tr>
+                        <th>Format</th>
+                        <th>Compressió</th>
+                        <th>Qualitat</th>
+                        <th>Mida <h5>Arxius de mateixa durada (0:29m)</h5></th>
+                        <th>Cas d’ús</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td>MP3 – Estéreo</td>
+                        <td>AMB PÈRDUA</td>
+                        <td>Mitjana</td>
+                        <td>Petita (508KB)</td>
+                        <td>Web bàsica</td>
+                    </tr>
+                    <tr>
+                        <td>MP3 – Mono</td>
+                        <td>AMB PÈRDUA</td>
+                        <td>Mitjana</td>
+                        <td>Mitjana-baixa (253KB)</td>
+                        <td>Música</td>
+                    </tr>
+                    <tr>
+                        <td>WAV</td>
+                        <td>SENSE PÈRDUA</td>
+                        <td>Molt alta</td>
+                        <td>Molt gran (5,04 MB)</td>
+                        <td>Edició/Música/Producció</td>
+                    </tr>
+                    <tr>
+                        <td>OGG</td>
+                        <td>AMB PÈRDUA</td>
+                        <td>Mitjana</td>
+                        <td>Mitjana (108 KB)</td>
+                        <td>Web lliure</td>
+                    </tr>
+                    <tr>
+                        <td>FLAC (16 bits)</td>
+                        <td>SENSE PÈRDUA</td>
+                        <td>Alta</td>
+                        <td>Mitjana (429KB)</td>
+                        <td>Streaming</td>
+                    </tr>
+                    <tr>
+                        <td>FLAC (24 bits)</td>
+                        <td>SENSE PÈRDUA</td>
+                        <td>Molt alta</td>
+                        <td>Gran (875 KB)</td>
+                        <td>Arxiu</td>
+                    </tr>
+                </tbody>
+            </table>
+        </section>
+
+    </main>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
